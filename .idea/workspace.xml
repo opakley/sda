@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="40f3efbf-1795-4785-9e3b-f585952920da" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/SolicitacaoSystemApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/controller/AnalistaAtendimentoController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/controller/CoberturaAnalistaController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/dto/CoberturaAnalistaRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/dto/DecisaoAnaliseRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/entity/CoberturaAnalista.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/enums/DecisaoAnalise.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/repository/CoberturaAnalistaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/service/AnalistaAtendimentoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/analista/service/CoberturaAnalistaService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/controller/AtendimentoController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/dto/AtendimentoResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/dto/Step1Request.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/dto/Step2Request.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/dto/Step3Request.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/dto/SubmitRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/dto/ViaCepResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/entity/Atendimento.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/enums/AtendimentoStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/enums/Prioridade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/enums/TipoServico.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/repository/AtendimentoRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/search/AtendimentoDocumento.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/search/AtendimentoIndexacaoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/search/AtendimentoPesquisaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/service/AtendimentoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/atendimento/service/ViaCepService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/auth/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/auth/dto/AuthResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/auth/dto/LoginRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/auth/dto/RegisterRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/auth/service/AuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/config/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/config/SecurityExceptionConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/config/SenhaConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/security/JwtAuthenticationEntryPoint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/security/JwtFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/security/JwtService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/usuario/controller/UsuarioController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/usuario/dto/UsuarioRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/usuario/entity/Usuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/usuario/enums/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/usuario/repository/UsuarioRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/kleyson/solicitacao/usuario/service/UsuarioService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/maven/archetype.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testes.http" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/clientesApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/config/InternacionalizacaoConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/model/entity/Cliente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/model/entity/Servico.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/model/repository/ClienteRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/model/repository/ServicoRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/rest/ApplicationControllerAdvice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/rest/ClienteController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/java/io/github/opakley/rest/exception/ApiErrors.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/resources/META-INF/maven/archetype.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/resources/archetype-resources/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/resources/archetype-resources/src/main/java/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/resources/archetype-resources/src/test/java/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../clientes/src/main/resources/messages.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clientes/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clientes/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../clientes/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../clientes/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../clientes/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3DP3qKhNhlUDCSQsMREZmTVxkSt" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Problems",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.keymap"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="40f3efbf-1795-4785-9e3b-f585952920da" name="Changes" comment="" />
+      <created>1778170069470</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778170069470</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
